@@ -1,6 +1,6 @@
 # Presentación
 Hola! Mi nombre es Antonio.
 
-En mi tiempo libre me gusta...  no tengo
+En mi tiempo libre me gusta dormir
 
-Mi instrucción favorita del manual de intel es... el shift
+Mi instrucción favorita del manual de intel es el shift
